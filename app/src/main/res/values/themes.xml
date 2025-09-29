@@ -1,0 +1,73 @@
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.SmartParkingApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/colorPrimary</item> <!-- Grey-Green -->
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item> <!-- Darker Grey-Green -->
+        <item name="colorAccent">@color/colorAccent</item> <!-- Accent Color -->
+
+        <!-- Background and Surface Colors -->
+        <item name="android:colorBackground">@color/colorBackground</item> <!-- Background Color -->
+        <item name="android:textColor">@color/black</item> <!-- Default text color -->
+        <item name="android:windowBackground">@color/colorBackground</item> <!-- Window background color -->
+
+        <!-- Material Components Customization -->
+        <item name="android:statusBarColor">@color/status_bar_color</item> <!-- Status bar color -->
+        <item name="android:windowLightStatusBar">true</item> <!-- Light Status Bar for dark backgrounds -->
+
+        <!-- Material Components Attributes -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        <!-- Elevation Shadow Settings -->
+        <item name="elevationOverlayEnabled">true</item>
+        <item name="elevationOverlayColor">@color/black</item>
+
+        <!-- Customize Text Appearance -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/gray_500</item>
+
+        <!-- Buttons and Inputs -->
+        <item name="colorControlNormal">@color/black</item>
+        <item name="colorControlActivated">@color/colorPrimary</item> <!-- Grey-Green for activated buttons -->
+        <item name="colorControlHighlight">@color/colorAccent</item> <!-- Accent Color for highlights -->
+
+        <!-- Input Fields & Text -->
+        <item name="android:textColorHint">@color/gray_500</item> <!-- Input Field Hint Color -->
+    </style>
+
+    <!-- Splash Activity Theme -->
+    <style name="Theme.SmartParkingApp.Splash" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item> <!-- Splash screen background color -->
+        <item name="android:statusBarColor">@color/status_bar_color</item> <!-- Custom status bar color -->
+    </style>
+
+    <!-- Login Activity Theme -->
+    <style name="Theme.SmartParkingApp.Login" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <!-- Register Activity Theme -->
+    <style name="Theme.SmartParkingApp.Register" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <!-- Map Activity Theme -->
+    <style name="Theme.SmartParkingApp.Map" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <!-- Add Spot Activity Theme -->
+    <style name="Theme.SmartParkingApp.AddSpot" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+    <!-- History Activity Theme -->
+    <style name="Theme.SmartParkingApp.History" parent="Theme.SmartParkingApp">
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+
+</resources>

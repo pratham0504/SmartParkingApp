@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">Smart Parking Spot Finder</string>
+
+    <!-- Common UI Texts -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <!-- Buttons -->
+    <string name="btn_register">Register</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_reserve_spot">Reserve Spot</string>
+    <string name="btn_view_details">View Details</string>
+
+    <!-- Error Messages -->
+    <string name="error_invalid_email">Invalid email address</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">Parking Spots</string>
+    <string name="map_marker_text">Available Spot</string>
+
+    <!-- Spot Details Screen -->
+    <string name="spot_details_title">Spot Details</string>
+    <string name="spot_location">Location: %1$s</string>
+    <string name="spot_availability">Available: %1$s</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Parking History</string>
+    <string name="history_empty_message">No history available</string>
+
+    <!-- Misc -->
+    <string name="app_description">Find available parking spots in real-time and reserve a spot near you.</string>
+    <string name="contact_support">Contact Support</string>
+
+    <!-- Google Maps API Key -->
+    <string name="google_maps_key">AIzaSyDPt21FYl98WHJqjulN2X5JanUYf2Hv0-Y</string>
+
+</resources>
